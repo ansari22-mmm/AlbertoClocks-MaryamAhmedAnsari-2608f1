@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Store Locator | Alberto Clocks</title>
+    <title>Store Locator | Alberto Jewellers</title>
     
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,7 +68,7 @@
                 <h1 class="locator-title">Find Our Stores</h1>
                 <div class="gold-divider"></div>
                 <p class="locator-description">
-                    Experience the art of fine horology in person. Visit our flagship salons for private consultations, bespoke timepiece viewings, and certified master watchmaker services.
+                    Experience the art of fine horology in person. Visit our flagship salons for private consultations, bespoke piece viewings, and certified master goldsmith services.
                 </p>
             </div>
         </section>
@@ -165,9 +165,9 @@
         <section class="map-section">
             <div class="container">
                 <div class="map-wrapper" id="store-map-wrap" data-lat="24.8607" data-lon="67.0011" data-zoom="13">
-                    <div id="store-map" role="img" aria-label="Map showing Alberto Clocks in Karachi, Pakistan"></div>
+                    <div id="store-map" role="img" aria-label="Map showing Alberto Jewellers in Karachi, Pakistan"></div>
                     <noscript>
-                        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=66.95%2C24.82%2C67.06%2C24.90&amp;layer=mapnik&amp;marker=24.8607%2C67.0011" title="Alberto Clocks in Karachi" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+                        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=66.95%2C24.82%2C67.06%2C24.90&amp;layer=mapnik&amp;marker=24.8607%2C67.0011" title="Alberto Jewellers in Karachi" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
                     </noscript>
                     <a class="map-open-link" href="https://www.google.com/maps/search/?api=1&query=Karachi,+Pakistan" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
                 </div>
@@ -229,7 +229,7 @@
 
         L.marker([lat, lon], {
             icon: L.divIcon({ className: '', html: '<div class="store-pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9] })
-        }).addTo(map).bindPopup('<strong>Alberto Clocks</strong><br>Karachi, Pakistan');
+        }).addTo(map).bindPopup('<strong>Alberto Jewellers</strong><br>Karachi, Pakistan');
 
         // Keep the map correct whenever its box changes size (rotation, resize, DevTools device switch)
         function fit() { map.invalidateSize(); map.setView([lat, lon], map.getZoom(), { animate: false }); }
